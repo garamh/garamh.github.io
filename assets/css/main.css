@@ -159,6 +159,23 @@ nav {
     -webkit-text-fill-color: transparent;
 }
 
+.hero-copy {
+    text-align: left;
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: flex-start;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.cta-button-secondary {
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    box-shadow: none;
+}
+
 @keyframes float {
     0%, 100% { transform: translateY(0px); }
     50% { transform: translateY(-10px); }
@@ -475,6 +492,15 @@ main {
 
     .hero h1 {
         font-size: 2.5rem;
+    }
+
+    .hero-copy {
+        text-align: center;
+    }
+
+    .hero-actions {
+        justify-content: center;
+        flex-wrap: wrap;
     }
 
     .about-content {
